@@ -106,7 +106,8 @@ public class SecurityConfig {
 
                 configuration.setAllowedOriginPatterns(Arrays.asList(
                                 "http://localhost:3000",
-                                "http://127.0.0.1:3000"
+                                "http://127.0.0.1:3000",
+                                "http://localhost:8088"
                 ));
                 configuration.setAllowedMethods(Arrays.asList(
                                 "GET", "POST", "PUT", "PATCH",
